@@ -1,7 +1,7 @@
 {
-  "version": "0.5.46",
-  "build": 546,
-  "url": "https://digestedswine.github.io/dynamic-asset-node/firmware/v1/chronicle-v1-0.5.46.bin",
-  "size": 1698672,
-  "notes": "Touch screen fix"
+  "version": "0.5.47",
+  "build": 547,
+  "url": "https://digestedswine.github.io/dynamic-asset-node/firmware/v1/chronicle-v1-0.5.47.bin",
+  "size": 2186160,
+  "notes": "Music test for the speaker"
 }
